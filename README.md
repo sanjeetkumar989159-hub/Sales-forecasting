@@ -1,1 +1,2 @@
-# Sales-forecasting
+# Sales-forecasting 
+#Amazon sales data
